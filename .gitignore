@@ -1,0 +1,10 @@
+ 
+data/*.csv
+venv/
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.zip
